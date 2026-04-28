@@ -1,13 +1,13 @@
 # Cricket Oracle
 
-Production-grade cricket oracle node that simulates live T20 ball-by-ball data, resolves four betting market categories, signs every result with secp256k1, publishes to Arbitrum Sepolia, broadcasts live updates over WebSocket, and renders a real-time trading-style dashboard.
+Production-grade cricket oracle node that simulates live T20 ball-by-ball data, resolves four betting market categories, signs every result with secp256k1, publishes to Ethereum Sepolia, broadcasts live updates over WebSocket, and renders a real-time trading-style dashboard.
 
 ## Stack
 
 - Go 1.21+ for the oracle service, signing engine, publisher, CLI tools, and audit logger
 - Solidity 0.8.19 for four independent oracle settlement contracts
 - React 18 + Vite + Tailwind CSS + Zustand + Recharts for the dashboard
-- Arbitrum Sepolia RPC: `https://sepolia-rollup.arbitrum.io/rpc`
+- Ethereum Sepolia RPC: `https://ethereum-sepolia-rpc.publicnode.com`
 
 ## Architecture
 
@@ -34,7 +34,7 @@ Copy `.env.example` to `.env` and fill in:
 
 - `make setup`: download Go and dashboard dependencies
 - `make keys`: print a fresh signing key and funded wallet key pair
-- `make deploy`: deploy all four contracts to Arbitrum Sepolia
+- `make deploy`: deploy all four contracts to Ethereum Sepolia
 - `make run`: start the oracle node, WebSocket server, and market settlement loop
 - `make dashboard`: start the dashboard dev server
 - `make build-go`: compile the oracle binary
@@ -51,7 +51,7 @@ Copy `.env.example` to `.env` and fill in:
 The codebase is complete and buildable without live keys. To complete testnet deployment:
 
 1. Run `make keys`
-2. Fund the wallet with Arbitrum Sepolia ETH
+2. Fund the wallet with Ethereum Sepolia ETH
 3. Run `make deploy`
 4. Add deployed addresses to `.env`
 5. Run `make run`
