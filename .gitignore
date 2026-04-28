@@ -1,0 +1,9 @@
+.env
+audit.log
+bin/
+
+dashboard/node_modules/
+dashboard/dist/
+
+.DS_Store
+Thumbs.db
